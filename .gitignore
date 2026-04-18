@@ -1,0 +1,22 @@
+/*
+!.gitignore
+# 允许 resource 目录
+!/resource/
+
+# 在 resource 下继续忽略所有内容
+/resource/*
+
+# 允许 resource/set 目录，并在其下默认继续忽略
+!/resource/set/
+/resource/set/*
+
+# 允许你要追踪的文件和目录
+!/resource/set/dynamic_campaign.set
+
+!/resource/set/ability/
+/resource/set/ability/*
+!/resource/set/ability/skill_*.*
+
+!/resource/set/dynamic_campaign/
+/resource/set/dynamic_campaign/*
+!/resource/set/dynamic_campaign/*.*
