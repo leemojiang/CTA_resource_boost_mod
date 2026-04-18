@@ -1,0 +1,7 @@
+{mod
+	{name "Resource Boost"}
+	{tags ""}
+	{desc "More MP for games"}
+	{minGameVersion "any"}
+	{maxGameVersion "any"}
+}

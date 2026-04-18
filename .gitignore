@@ -1,5 +1,6 @@
 /*
 !.gitignore
+!mod.info
 # 允许 resource 目录
 !/resource/
 
