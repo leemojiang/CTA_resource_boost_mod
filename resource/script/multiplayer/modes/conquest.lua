@@ -13,8 +13,8 @@ local StartSpawnTime = {
 -- Time from last purchase AI will wait before attempting to buy a new unit.
 local SpawnCooldownTime = {
 	-- Time between each wave
-	DCGWaveOffMin = 2 * 60000, 
-	DCGWaveOffMax = 2.5 * 60000,
+	DCGWaveOffMin = 2 * 40000, 
+	DCGWaveOffMax = 2.5 * 40000,
 	-- Time between each spawn
 	DCGMin = 2 * 1000, 
 	DCGMax = 7 * 1000,
@@ -23,7 +23,7 @@ local SpawnCooldownTime = {
 -- Number of possible units than can be in a wave attack
 local WaveUnit = {
 	Min = 7,
-	Max = 10,
+	Max = 15,
 }
 
 -- Sets time limit AI will wait for a unit it has chosen to buy if the unit is not yet available

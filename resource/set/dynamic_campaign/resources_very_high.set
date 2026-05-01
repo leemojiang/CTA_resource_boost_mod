@@ -40,12 +40,12 @@
 			{Rewards 1.0}
 		}
 		{Standard
-			{BotResources 2.5}
+			{BotResources 2.3}
 			{BotVeterancy 1}
 			{Rewards 1.25}
 		}
 		{High
-			{BotResources 3.0}
+			{BotResources 2.8}
 			{BotVeterancy 2}
 			{Rewards 1.5}
 		}
