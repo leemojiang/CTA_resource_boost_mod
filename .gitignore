@@ -21,3 +21,11 @@
 !/resource/set/dynamic_campaign/
 /resource/set/dynamic_campaign/*
 !/resource/set/dynamic_campaign/*.*
+
+!/resource/script/
+/resource/script/*
+!/resource/script/multiplayer/
+/resource/script/multiplayer/*
+!/resource/script/multiplayer/modes/
+/resource/script/multiplayer/modes/*
+!/resource/script/multiplayer/modes/conquest.lua
